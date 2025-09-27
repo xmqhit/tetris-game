@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden; /* 防止横向滚动 */
+  touch-action: manipulation; /* 优化触摸性能 */
+  -webkit-tap-highlight-color: transparent; /* 移除点击高亮 */
+  -webkit-touch-callout: none; /* 禁用长按菜单 */
+  -webkit-user-select: none; /* 禁用文本选择 */
+  user-select: none;
+}
+
+#app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 移动端优化 */
+@media screen and (max-width: 768px) {
+  body {
+    min-height: 100vh;
+    min-height: -webkit-fill-available; /* iOS Safari 修复 */
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  
+  #app {
+    width: 100%;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+}

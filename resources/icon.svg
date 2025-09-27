@@ -1,0 +1,60 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c3e50"/>
+      <stop offset="100%" style="stop-color:#3498db"/>
+    </linearGradient>
+    <linearGradient id="block1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e74c3c"/>
+      <stop offset="100%" style="stop-color:#c0392b"/>
+    </linearGradient>
+    <linearGradient id="block2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498db"/>
+      <stop offset="100%" style="stop-color:#2980b9"/>
+    </linearGradient>
+    <linearGradient id="block3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2ecc71"/>
+      <stop offset="100%" style="stop-color:#27ae60"/>
+    </linearGradient>
+    <linearGradient id="block4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f39c12"/>
+      <stop offset="100%" style="stop-color:#e67e22"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="1024" height="1024" fill="url(#bg)" rx="120"/>
+  
+  <!-- 游戏板边框 -->
+  <rect x="150" y="100" width="724" height="824" fill="none" stroke="white" stroke-width="12" rx="20"/>
+  
+  <!-- 俄罗斯方块 - L形 -->
+  <rect x="200" y="200" width="80" height="80" fill="url(#block1)" rx="8"/>
+  <rect x="200" y="280" width="80" height="80" fill="url(#block1)" rx="8"/>
+  <rect x="200" y="360" width="80" height="80" fill="url(#block1)" rx="8"/>
+  <rect x="280" y="360" width="80" height="80" fill="url(#block1)" rx="8"/>
+  
+  <!-- 俄罗斯方块 - 直线 -->
+  <rect x="400" y="200" width="80" height="80" fill="url(#block2)" rx="8"/>
+  <rect x="400" y="280" width="80" height="80" fill="url(#block2)" rx="8"/>
+  <rect x="400" y="360" width="80" height="80" fill="url(#block2)" rx="8"/>
+  <rect x="400" y="440" width="80" height="80" fill="url(#block2)" rx="8"/>
+  
+  <!-- 俄罗斯方块 - T形 -->
+  <rect x="600" y="280" width="80" height="80" fill="url(#block3)" rx="8"/>
+  <rect x="520" y="360" width="80" height="80" fill="url(#block3)" rx="8"/>
+  <rect x="600" y="360" width="80" height="80" fill="url(#block3)" rx="8"/>
+  <rect x="680" y="360" width="80" height="80" fill="url(#block3)" rx="8"/>
+  
+  <!-- 俄罗斯方块 - 方形 -->
+  <rect x="200" y="600" width="80" height="80" fill="url(#block4)" rx="8"/>
+  <rect x="280" y="600" width="80" height="80" fill="url(#block4)" rx="8"/>
+  <rect x="200" y="680" width="80" height="80" fill="url(#block4)" rx="8"/>
+  <rect x="280" y="680" width="80" height="80" fill="url(#block4)" rx="8"/>
+  
+  <!-- 一些散落的方块 -->
+  <rect x="520" y="600" width="80" height="80" fill="url(#block1)" rx="8"/>
+  <rect x="600" y="600" width="80" height="80" fill="url(#block2)" rx="8"/>
+  <rect x="680" y="600" width="80" height="80" fill="url(#block3)" rx="8"/>
+  <rect x="760" y="600" width="80" height="80" fill="url(#block4)" rx="8"/>
+</svg>
